@@ -11,9 +11,3 @@ Aplikacja, prócz odtwarzania muzyki i video, będzie umożliwiała prostą nawi
 ### **3. Technologia:**
 
 Aplikacja będzie napisana w C#, i korzystać z .NET Framework i Windows Forms.
-
-### **4. Autorzy:**
-
-Za przygotowanie aplikacji odpowiedzialni są:
-* Patryk Głowacki
-* Michał Przybylski
