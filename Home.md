@@ -10,4 +10,5 @@ Aplikacja, prócz odtwarzania muzyki i video, będzie umożliwiała prostą nawi
 
 ### **3. Technologia:**
 
-Aplikacja jest napisana w C#, korzystać z .NET Framework, Windows Forms, oraz z biblioteki PVS.MediaPlayer.
+Aplikacja jest napisana w języku C#, wykorzystuje technologię .NET Framework, Windows Forms, oraz biblioteki PVS.MediaPlayer opartej na bibliotekach Microsoft Media Foundation. By móc korzystać z odtwarzacza niezbędne jest posiadanie zainstalowanego pakietu Media Feature na swoim urządzeniu.
+https://www.microsoft.com/en-us/software-download/mediafeaturepack
